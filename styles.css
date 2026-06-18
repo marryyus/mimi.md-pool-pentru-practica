@@ -1,0 +1,1468 @@
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-BlackItalic.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-BlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-Black.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-Bold.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-Black.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-Black.woff') format('woff');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-Book.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-Book.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-Light.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-Thin.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-ThinItalic.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-LightItalic.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-BoldItalic.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-BoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Ultra';
+    src: url('fonts/gotham/Gotham-Ultra.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-Ultra.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-BookItalic.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-BookItalic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Ultra';
+    src: url('fonts/gotham/Gotham-UltraItalic.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-UltraItalic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-MediumItalic.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-Medium.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-XLightItalic.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-XLightItalic.woff') format('woff');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham';
+    src: url('fonts/gotham/Gotham-XLight.woff2') format('woff2'),
+        url('fonts/gotham/Gotham-XLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-BlackItalic.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-BlackItalic.woff') format('woff');
+    font-weight: 900;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-ThinItalic.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-ThinItalic.woff') format('woff');
+    font-weight: 100;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-BookItalic.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-BookItalic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-Light.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-Medium.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-Thin.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-Thin.woff') format('woff');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-BoldItalic.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-BoldItalic.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond Ultra';
+    src: url('fonts/gotham/GothamCond-Ultra.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-Ultra.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-LightItalic.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-LightItalic.woff') format('woff');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-Bold.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond Ultra';
+    src: url('fonts/gotham/GothamCond-UltraItalic.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-UltraItalic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-Book.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-Book.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gotham Cond';
+    src: url('fonts/gotham/GothamCond-MediumItalic.woff2') format('woff2'),
+        url('fonts/gotham/GothamCond-MediumItalic.woff') format('woff');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+html {
+    scroll-behavior: smooth;
+
+
+
+}
+body {
+    font-family: "Sumana", serif;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+    overflow-x: hidden;
+     scroll-behavior: smooth;
+     
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+.back-to-top {
+  position: fixed;
+  right: 30px;
+  bottom: 30px;
+  cursor: pointer;
+  width: 40px;             
+  height: 40px;
+  display: flex;
+  flex-direction: column;   
+  align-items: center;      
+  justify-content: center; 
+  gap: 4px;                 
+  border-radius: 50%;     
+  border: 1px solid #1078a9;
+  background: white;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+  z-index:99;
+}
+
+.back-to-top svg {
+  width: 20px;
+height: 10px;
+flex-shrink: 0;
+}
+
+.back-to-top-text {
+    display: none;
+  color: #FFF;
+text-align: center;
+font-family: Gotham;
+font-size: 8px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+transition: color 0.25s ease;
+}
+
+.back-to-top:hover {
+  background-color: #1078a9;
+  border-color: #1078a9;
+}
+
+.back-to-top:hover svg rect, .back-to-top:hover svg path {
+  stroke: #FFFFFF;
+}
+
+.back-to-top:hover .back-to-top-text {
+    display: unset;
+  color: #FFFFFF;
+}
+
+
+/* landing */
+.hero {
+    display: flex;
+    padding: 20px 35px 52px 35px;
+    flex-direction: column;
+    align-items: center;
+    gap: 224px;
+    align-self: stretch;
+    background: linear-gradient(180deg, rgba(14, 43, 73, 0.00) 0%, rgba(14, 43, 73, 0.45) 100%), url(img/pool_hero.webp) lightgray 50% / cover no-repeat;
+}
+
+.link-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    align-self: stretch;
+}
+
+.logo-hero {
+    display: flex;
+    align-items: center;
+}
+
+.logo-hero img {
+    width: 125px;
+    height: 55px;
+}
+
+.right-menu {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    height: 29px;
+}
+.right-menu .btn-contact p {
+  transition: color 0.3s ease, font-weight 0.3s ease;
+}
+
+.right-menu .btn-contact:hover p {
+  color: black;
+  font-weight: 400;
+}
+
+.btn-contact {
+    display: flex;
+    width: 176px;
+    height: 29px;
+    padding: 6px 8px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 50px;
+    background: #FFF;
+}
+
+.btn-contact p {
+    color: #2E2E2B;
+    text-align: center;
+    font-family: Gotham;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    text-transform: uppercase;
+
+}
+
+
+.btn-contact svg {
+    color: #2E2E2B;
+    text-align: center;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.language-selector {
+    display: flex;
+    height: 29px;
+    padding: 5px 8px 5px 8px;
+    align-items: center;
+    gap: 5px;
+    flex-shrink: 0;
+    border-radius: 50px;
+    border: 1px solid #FFF;
+
+    transition:
+        background-color 500ms ease,
+        color 200ms ease,
+        border-color 200ms ease;
+}
+
+
+.language-selector svg {
+    width: 16px;
+    height: 16px;
+    stroke-width: 1px;
+    stroke: #FFF;
+
+    transition: stroke 500ms ease;
+}
+
+.txt-ro {
+    display: flex;
+    width: 20px;
+    height: 12px;
+    flex-direction: column;
+    justify-content: center;
+    color: #FFF;
+    font-family: Gotham;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 12px;
+    text-transform: uppercase;
+}
+
+.language-selector:hover {
+    background: #FFF;
+    cursor: pointer;
+
+}
+
+.language-selector:hover .txt-ro {
+    color: #000;
+}
+
+.language-selector:hover svg path {
+    stroke: #000 !important;
+}
+
+
+.text-hero p {
+    color: white;
+    text-align: center;
+    font-family: Sumana;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+    text-transform: uppercase;
+
+}
+
+
+.language-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.language-menu {
+    position: absolute;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    align-self: stretch;
+    top: 100%;
+    right: 0;
+    border-radius: 8px;
+    background: #FFF;
+    width: 100%;
+    padding: 8px 0px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.16);
+    z-index: 20;
+    MARGIN-TOP: 2px;
+}
+
+.language-menu button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    color: #000;
+    font-family: Gotham;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%;
+    text-transform: uppercase;
+}
+
+.language-menu button:hover {
+    background-color: #f0f0f0;
+}
+
+
+
+
+/* sectiune cuprins */
+
+.cuprins-section {
+    display: flex;
+    min-width: 570px;
+    padding: 16px 144px;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 16px 30px;
+    align-self: stretch;
+    flex-wrap: wrap;
+    background: #1078a9;
+    z-index:999;
+}
+
+.cat-name {
+    display: flex;
+    width: auto;
+    height: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.cat-name p {
+    color: rgba(255, 255, 255, 0.70);
+    text-align: center;
+    font-family: Gotham;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+}
+
+.line {
+    width: 1px;
+    height: 13px;
+    background: rgba(255, 255, 255, 0.34);
+}
+
+.cuprins-section .cat-name {
+  cursor: pointer;
+}
+
+.cuprins-section .cat-name p {
+  transition: color 0.5s ease, font-weight 0.5s ease;
+}
+
+.cuprins-section .cat-name:hover p {
+  color: #FFFFFF;
+  font-weight: 400;
+}
+
+
+
+
+/* sectiune alergeni */
+.alergeni-section {
+    display: flex;
+    padding: 36px  24px ;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.frame-alg {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    align-self: stretch;
+}
+
+.txt-alg {
+    color: #000;
+    font-family: Gotham;
+    font-size: 14px;
+    font-style: italic;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.alergeni {
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    gap: 32px 35px;
+    align-self: stretch;
+    flex-wrap: wrap;
+}
+
+.alergen-container {
+    display: flex;
+    height: 55px;
+    flex-direction: column;
+    align-items: center;
+    gap: 11px;
+}
+
+.alergen-icon {
+    display: flex;
+    width: 30px;
+    height: 30px;
+    padding: 2px 6px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.alergen-icon img {
+    width: 30px;
+    height: 30px;
+    flex-shrink: 0;
+    fill: #84644E;
+}
+
+.alergen-container p {
+    color: #000;
+    text-align: center;
+    font-family: Gotham;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: capitalize;
+    margin:0;
+}
+
+.arrow {
+    display: none;
+}
+
+/* sectiune meniu */
+
+.sectiune-meniu {
+   display: flex;
+flex-direction: column;
+align-items: center !important;
+gap: 32px;
+align-self: stretch;
+max-width: 1152px;
+margin:0 auto;
+    
+
+
+}
+
+.cat-title {
+    /* display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    align-self: stretch; */
+    display: flex;
+min-width: 570px;
+max-width: 1152px;
+justify-content: center;
+align-items: center;
+gap: 20px;
+align-self: stretch;
+height: 32px;
+margin-top:52px;
+}
+
+.cat-lines1,
+.cat-lines2 {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    gap: -1px;
+    flex: 1 0 0;
+}
+
+.cat-lines1 svg {
+    width: 11.25px;
+    height: 13.5px;
+    fill: #1078a9;
+}
+
+.cat-lines2 svg {
+    transform: rotate(180deg);
+}
+
+.cat-lines1 hr,
+.cat-lines2 hr {
+    width: 100%;
+    flex: 1 0 0;
+}
+
+.cat-title p {
+    color: #000;
+    font-family: Sumana;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%;
+    text-transform: uppercase;
+    text-wrap: nowrap;
+}
+
+/* produs */
+.produse {
+    /* display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    row-gap:20px;
+    width: 100%; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+min-width: 570px;
+max-width: 1152px;
+align-items: flex-start;
+align-content: flex-start;
+gap: 10px;
+align-self: stretch;
+flex-wrap: wrap;
+margin-bottom:52px;
+}
+
+.produs-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 630px;
+    min-width: 245px;
+max-width: 280px;
+    min-width: 0;
+}
+
+.produs-image-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.produs-image-wrapper img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 4px 4px 0 0;
+}
+
+.alergeni-prod {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    z-index: 2;
+}
+
+.alergeni-prod svg {
+    display: flex;
+    width: 25px;
+    height: 25px;
+    justify-content: center;
+    align-items: center;
+    padding: 3px;
+    color: #FFF;
+}
+
+.produs-card img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    border-radius: 4px 4px 0 0;
+}
+
+.produs-info {
+    display: flex;
+    height: 200px;
+    padding: 24px 12px;
+    flex-direction: column;
+    justify-content: space-between;  
+    align-items: center;
+    flex-shrink: 0;
+    align-self: stretch;
+    border-radius: 0 0 2px 2px;
+    border-right: 0.5px solid black;
+    border-bottom: 0.5px solid black;
+    border-left: 0.5px solid black;
+    background: #FFF;
+}
+
+.produs-info-subtitr {
+    display: flex;
+    height: 200px;
+    padding: 24px 12px;
+    flex-direction: column;
+    justify-content: space-between;  
+    align-items: center;
+    flex-shrink: 0;
+    align-self: stretch;
+    border-radius: 0 0 2px 2px;
+    border-right: 0.5px solid black;
+    border-bottom: 0.5px solid black;
+    border-left: 0.5px solid black;
+    background: #FFF;
+}
+
+.prod-title {
+    align-self: stretch;
+    height: 50px;
+    color: black;
+    text-align: center;
+    font-family: Sumana;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    letter-spacing: 0.36px;
+    text-transform: uppercase;
+    margin: 0;           
+    flex-shrink: 0;      
+}
+
+.prod-desc {
+    color: #757575;
+    text-align: center;
+    font-family: Gotham;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 325;
+    line-height: 140%;
+    margin: 0;           
+    flex-grow: 1;        
+    display: flex;       
+    align-items: center; 
+}
+
+.w-p {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    align-self: stretch;
+    margin: 0;           
+    flex-shrink: 0;      
+}
+
+.gr {
+    display: flex;
+    height: 10px;
+    align-items: center;
+    gap: 6px;
+    color: #757575;
+    font-family: "Avenir Next";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.price-cont {
+    display: flex;
+    height: 20px;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.price {
+    color: #000;
+    text-align: right;
+    font-family: Sumana;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 110%;
+}
+
+.currency {
+    color: #000;
+    text-align: right;
+    font-family: Gotham;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 110%;
+    letter-spacing: -0.24px;
+}
+
+.prod-card1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;  
+    align-items: center;
+    width: 280px;
+    height: 264px;
+    min-width: 0;
+    padding: 24px 12px;
+    border-radius: 2px;
+    border: 0.5px solid black;
+    background: #FFF;
+}
+
+.title-card1 {
+    height: 50px;
+    flex-shrink: 0;
+    align-self: stretch;
+    color: black;
+    text-align: center;
+    font-family: Sumana;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    letter-spacing: 0.36px;
+    text-transform: uppercase;
+    margin: 0;           
+    margin-bottom:20px;
+}
+
+.text-card1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    align-self: stretch;
+    flex-grow: 1;        
+    justify-content: center; 
+}
+
+.desc-card1 {
+    color: #757575;
+    text-align: center;
+    font-family: Gotham;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    margin: 0;           
+}
+
+.vegan-card1 {
+    color: #1078a9;
+    font-family: Gotham;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    margin: 0;           
+    margin-bottom:15px;
+}
+
+.alergeni-card1 {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    justify-content: center;
+}
+
+.alergeni-card1 svg {
+    width: 25px;
+    color: #84644E;
+}
+
+
+
+
+/* bauturi */
+.bauturi-lista {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 36px;
+    align-self: stretch;
+    flex-wrap: wrap;
+
+}
+
+
+.bauturi-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    flex: 0 1 calc(50% - 48px);
+    align-self: stretch;
+
+}
+
+.titlu-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    align-content: flex-end;
+    row-gap: 1px;
+    align-self: stretch;
+    flex-wrap: wrap;
+}
+
+.titlu-bautura {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.nume-bautura {
+    color: #000;
+    font-family: Sumana;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 110%;
+    letter-spacing: 0.36px;
+    text-transform: uppercase;
+}
+
+.cantitate-bautura {
+    color: #757575;
+    font-family: Gotham;
+    font-size: 10px;
+    font-style: normal;
+    font-weight: 325;
+    line-height: 100%;
+}
+
+.pret-bautura {
+    display: flex;
+    height: 20px;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.pret-valoare {
+    color: #000;
+    text-align: right;
+    font-family: Sumana;
+    font-size: 24px;
+    font-style: normal;
+        
+    font-weight: 400;
+    line-height: 110%;
+}
+
+.linie-bauturi {
+    background: black;
+    width: 100%;
+    height: 0.5px;
+}
+
+.desc-bauturi {
+    align-self: stretch;
+    color: #1078a9;
+    font-family: Gotham;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 140%;
+}
+
+/* prod-carduri la divinuri (fara desc)*/
+.bez-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 431px;
+    width: 280px;
+    min-width: 0;
+    border-radius: 4px;
+    background: #FFF;
+    border-radius: 4px 4px 0 0;
+    border-top: 0.5px solid #000;
+    border-right: 0.5px solid #000;
+    border-left: 0.5px solid #000;
+    border-bottom: 0.5px solid #000;
+}
+
+.bez-card img {
+    display: block;
+    height: 277px;
+    padding: 20px 0;
+    align-items: center;
+    object-fit: contain;
+    object-position: center;
+    flex-shrink: 0;
+    align-self: stretch;
+}
+
+.bez-info {
+    display: flex;
+    height: 154px;
+    padding: 24px 12px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 36px;
+    flex-shrink: 0;
+    align-self: stretch;
+}
+
+.bez-title {
+
+    height: 50px;
+    flex-shrink: 0;
+    align-self: stretch;
+    color: black;
+    text-align: center;
+    font-family: Sumana;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    letter-spacing: 0.36px;
+    text-transform: uppercase;
+}
+
+.w-p-bez {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    align-self: stretch;
+}
+
+.gr-bez {
+    display: flex;
+    height: 10px;
+    align-items: center;
+    gap: 6px;
+    color: #757575;
+    font-family: "Avenir Next";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.price-cont-bez {
+    display: flex;
+    height: 20px;
+    align-items: flex-end;
+    gap: 4px;
+}
+
+.price-bez {
+    color: #000;
+    text-align: right;
+    font-family: Sumana;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 110%;
+}
+
+.currency-bez {
+    color: #000;
+    text-align: right;
+    font-family: Gotham;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 110%;
+    letter-spacing: -0.24px;
+}
+
+/* pentru wine card */
+
+.wine-list-cont {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    align-self: stretch;
+}
+
+.wine-cont {
+    width: 100%;
+    margin: 0 auto;              
+    display: grid;
+    grid-template-columns: 1fr 1fr;  
+    gap: 52px;                   
+    align-items: start;         
+}
+
+.img-wine {
+    display: flex;
+    min-width: 350px;
+    padding: 16px 32px;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 0 0;
+    border-radius: 4px;
+    gap:6px;
+}
+#simbol_nou {
+    height: 372px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.00) 14.26%), url(img/simbol_nou.jpg) lightgray 50% / cover no-repeat;
+}
+
+#seria_clasica {
+
+    height: 702px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.00) 14.26%), url(img/seria_clasica.webp) lightgray 50% / cover no-repeat;
+}
+
+#seria_limited {
+    height: 548px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.00) 14.26%), url(img/seria_limited.webp) lightgray 50% / cover no-repeat;
+}
+
+#seria_element {
+    height: 372px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.00) 14.26%), url(img/seria_element.jpg) lightgray 50% / cover no-repeat;
+}
+
+#seria_chef {
+    height: 372px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.00) 14.26%), url(img/seria_chef.webp) lightgray 50% / cover no-repeat;
+}
+
+#seria_governor {
+    height: 548px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.00) 14.26%), url(img/seria_governor.webp) lightgray 50% / cover no-repeat;
+}
+
+#seria_special {
+    height: 202px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.00) 14.26%), url(img/seria_special.png) lightgray 50% / cover no-repeat;
+}
+
+#seria_spumant {
+    height: 457px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.00) 14.26%), url(img/seria_spumant.webp) lightgray 50% / cover no-repeat;
+}
+
+#taste_of_moldova {
+
+    height: 202px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.70) 0%, rgba(0, 0, 0, 0.00) 31.65%), url(img/tastemd.PNG) lightgray 50% / cover no-repeat;
+
+
+}
+.text-wine{
+    display: flex;
+flex-direction: column;
+align-items: center;
+gap: 6px;
+}
+
+.titlu-wine {
+    color: #FFF;
+    font-family: Sumana;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 110%;
+    letter-spacing: 0.48px;
+    text-transform: uppercase;
+}
+.subtitlu-wine{
+   
+    color: #FFF;
+font-family: Sumana;
+font-size: 17px;
+font-style: normal;
+font-weight: 400;
+line-height: 18.7px;
+letter-spacing: 0.34px;
+text-transform: capitalize;
+align-self: center;
+justify-self: center;
+    
+}
+
+.bauturi-col {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-top:32px;
+    padding-bottom:32px;
+}
+
+
+
+
+.bauturi-item1 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    align-self: stretch;
+}
+
+/* footerul */
+footer{
+    display: flex;
+min-width: 570px;
+padding: 36px 144px 16px 144px;
+flex-direction: column;
+align-items: flex-start;
+gap: 36px;
+align-self: stretch;
+background: #1078a9;
+margin-top:50px;
+}
+.copyright{
+    color: white;
+font-family: Gotham;
+font-size: 10px;
+font-style: normal;
+font-weight: 400;
+line-height: 119%; 
+}
+.container-footer{
+    display: flex;
+min-width: 570px;
+max-width: 1152px;
+justify-content: space-between;
+align-items: flex-start;
+align-content: flex-start;
+row-gap: 32px;
+align-self: stretch;
+flex-wrap: wrap;
+}
+.footer-logo{
+    display: flex;
+width: 135.73px;
+height: 60px;
+justify-content: center;
+align-items: center;
+flex-shrink: 0;
+}
+.footer-logo svg{
+    width: 135.738px;
+height: 60px;
+flex-shrink: 0;
+}
+
+.footer-contact{
+    display: flex;
+width: 195px;
+flex-direction: column;
+align-items: flex-start;
+gap: 16px;
+}
+.footer-contact span{
+    display: flex;
+height: 18px;
+align-items: center;
+gap: 10px;
+color: #FFF;
+font-family: Gotham;
+font-size: 14px;
+font-style: normal;
+font-weight: 500;
+line-height: 119%; 
+transition: color 0.3s ease, transform 0.3s ease;
+}
+.footer-contact a {
+    color: inherit;         
+    text-decoration: none;  
+}
+.footer-contact span:hover {
+    transform: scale(1.071);         
+}
+
+
+
+.footer-locatie{
+    display: flex;
+width: 284px;
+height: 18px;
+align-items: center;
+gap: 10px;
+color: white;
+font-family: Gotham;
+font-size: 14px;
+font-style: normal;
+font-weight: 400;
+line-height: 119%; 
+transition: color 0.3s ease, transform 0.3s ease;
+}
+.footer-locatie:hover{
+    color: #FFF;
+transform: scale(1.071);
+}
+
+
+
+/* animatii de scroll */
+
+.produs-card,
+.prod-card1,
+.bez-card,
+.bauturi-item,
+.bauturi-item1,
+.wine-cont,
+.sectiune-meniu {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease-out;
+}
+
+.produs-card.show,
+.prod-card1.show,
+.bez-card.show,
+.bauturi-item.show,
+.bauturi-item1.show,
+.wine-cont.show,
+.sectiune-meniu.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+

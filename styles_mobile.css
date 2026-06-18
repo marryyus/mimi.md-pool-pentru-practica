@@ -1,0 +1,694 @@
+@media (max-width: 767px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    /* landing */
+    .hero {
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-top: 20px;
+        padding-bottom: 32px;
+    }
+
+    .btn-contact p {
+        font-size: 12px;
+    }
+
+    /* cuprins */
+    .cuprins-section {
+        display: flex;
+        padding: 16px 0;
+        gap: 16px;
+    }
+
+    .cat-name p {
+        font-size: 12px;
+    }
+
+    .line {
+        display: none;
+    }
+
+    .cat-name {
+        padding-right: 16px;
+        margin-right: 16px;
+        border-right: 1px solid rgba(255, 255, 255, 0.34);
+    }
+
+    .cat-name:last-of-type {
+        border-right: none;
+        margin-right: 0;
+        padding-right: 0;
+    }
+
+    /* alergeni */
+    .alergeni-section {
+        padding: 16px 12px !important;
+    }
+
+    .frame-alg {
+        min-width: auto;
+        width: 100%;
+        gap: unset;
+    }
+
+    .alergeni {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 32px 12px;
+        overflow: hidden;
+        max-height: 0;
+        opacity: 0;
+        transform: translateY(-8px);
+        transition: max-height 360ms cubic-bezier(.2, .9, .2, 1), opacity 400ms ease, transform 500ms cubic-bezier(.2, .9, .2, 1);
+        pointer-events: none;
+    }
+
+    .txt-alg {
+        width: 100%;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .arrow {
+        display: flex;
+        visibility: visible;
+        width: 11px;
+        height: 5.5px;
+        stroke-width: 2px;
+        stroke: #84644E;
+    }
+
+    .arrow,
+    .arrow-mob {
+        cursor: pointer;
+    }
+
+    .arrow {
+        transition: transform 300ms ease;
+        transform: rotate(0deg);
+    }
+
+    .frame-alg.open .arrow {
+        transform: rotate(180deg);
+    }
+
+    .frame-alg.open .alergeni {
+        max-height: 2000px;
+        opacity: 1;
+        transform: translateY(0);
+        pointer-events: auto;
+        padding-bottom: 12px;
+        box-sizing: border-box;
+        margin-top: 20px;
+    }
+
+    .alergen-container p {
+        margin-bottom: 4px;
+    }
+
+    .arrow-mob {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+
+    /* sectiune meniu */
+    .sectiune-meniu {
+        padding: 16px 12px;
+        gap: 16px;
+    }
+
+    .cat-title {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        align-self: stretch;
+        min-width: unset;
+        max-width: unset;
+        height: 20px;
+        margin-top:unset;
+    }
+
+    .cat-title p {
+        color: #000;
+        font-family: Sumana;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 100%;
+        text-transform: uppercase;
+    }
+
+    /* produse */
+    .produse {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        width: 100%;
+        min-width: unset;
+        max-width: unset;
+        justify-content: center;
+        margin-bottom: unset;
+    }
+
+    .produs-card {
+        height: 100%;
+        width: 100%;
+        min-width: unset;
+        max-width: unset;
+    }
+
+    .produs-image-wrapper {
+        height: 100%;
+    }
+
+    .alergeni-prod {
+        gap: 7px;
+    }
+
+    .alergeni-prod svg {
+        width: 18px;
+        height: 18px;
+        padding: 1px;
+    }
+
+    .produs-card img {
+        display: flex;
+        height: 248px;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        align-self: stretch;
+    }
+
+    .produs-info {
+        display: flex;
+        height: 148px;
+        padding: 8px 4px;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        align-self: stretch;
+    }
+
+    .produs-info-subtitr {
+        display: flex;
+        height: 148px;
+        padding: 8px 4px;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        align-self: stretch;
+    }
+
+    .prod-title {
+        height: 34px;
+        color: black;
+        text-align: center;
+        font-family: Sumana;
+        font-size: 13px;
+        font-style: normal;
+        font-weight: 400;
+        letter-spacing: 0.36px;
+        text-transform: uppercase;
+        margin: 0;
+        flex-shrink: 0;
+        align-self: stretch;
+    }
+
+    .prod-desc {
+        color: #757575;
+        text-align: center;
+        font-family: Gotham;
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 325;
+        line-height: 140%;
+        margin: 0;
+        flex-grow: 1;
+        display: flex;
+        align-items: center;
+    }
+
+    .w-p {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        align-self: stretch;
+        margin: 0;
+        flex-shrink: 0;
+    }
+
+    .gr {
+        color: #757575;
+        font-family: "Avenir Next";
+        font-size: 9px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+    }
+
+    .price-cont {
+        display: flex;
+        height: 15.714px;
+        align-items: flex-end;
+        gap: 2px;
+    }
+
+    .price {
+        color: #000;
+        text-align: right;
+        font-family: Sumana;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 110%;
+    }
+
+    .currency {
+        color: #000;
+        text-align: right;
+        font-family: Gotham;
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 110%;
+        letter-spacing: -0.2px;
+    }
+
+    /* pentru prod fara poza */
+    .prod-card1 {
+        height: 165px;
+        width: 100%;
+        padding: 8px 4px;
+        border-top: 0.7px solid black;
+        justify-content: space-between;
+        gap: unset;
+    }
+
+    .title-card1 {
+        height: 34px;
+        flex-shrink: 0;
+        align-self: stretch;
+        color: black;
+        text-align: center;
+        font-family: Sumana;
+        font-size: 13px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        letter-spacing: 0.24px;
+        text-transform: uppercase;
+        margin: 0;
+        margin-bottom: 10px;
+    }
+
+    .alergeni-card1 {
+        display: flex;
+        padding: 3px 4.2px;
+        justify-content: center;
+        align-items: center;
+        gap: 6px;
+    }
+
+    .alergeni-card1 svg {
+        width: 12px;
+    }
+
+    .text-card1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        flex-shrink: 0;
+        align-self: stretch;
+        flex-grow: 1;
+        justify-content: center;
+    }
+
+    .desc-card1 {
+        height: auto;
+        /* MODIFICAT din 26px */
+        color: #757575;
+        text-align: center;
+        font-family: Gotham;
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        margin: 0;
+    }
+
+    .vegan-card1 {
+        color: #6C4932;
+        font-family: Gotham;
+        font-size: 9px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        margin: 0;
+        margin-bottom: 20px;
+    }
+
+
+    /* bauturi */
+    .bauturi-lista {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 32px;
+        align-self: stretch;
+    }
+
+    .bauturi-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        align-self: stretch;
+        width: 100%;
+    }
+
+    .nume-bautura {
+        font-size: 14px;
+        font-weight: 400;
+        line-height: 110%;
+        letter-spacing: 0.28px;
+    }
+
+    .cantitate-bautura {
+        font-size: 10px;
+        font-weight: 400;
+
+
+
+    }
+
+    .pret-bautura {
+        gap: 2px;
+    }
+
+    .pret-valoare {
+        font-size: 18px;
+        font-weight: 400;
+        line-height: 110%;
+    }
+
+    .desc-bauturi {
+        max-width:60%;
+        font-size: 10px;
+        line-height: 160%;
+    }
+
+
+    .wine-cont .bauturi-item1 {
+        position: relative;
+    }
+
+    .wine-cont .bauturi-item1 .titlu-container {
+        position: relative;
+    }
+
+    .wine-cont .bauturi-item1 .cantitate-bautura {
+        position: absolute;
+        right: 0;
+        top: calc(100% + 20px);
+        text-align: right;
+    }
+
+
+
+
+
+
+    /* prod-carduri la divinuri (fara desc)*/
+    .bez-card {
+        height: 100%;
+        width: 100%;
+    }
+
+    .bez-card img {
+        display: flex;
+        height: 167px;
+        padding: 0;
+        padding-top: 20px;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: center;
+        align-self: stretch;
+    }
+
+    .bez-info {
+        display: flex;
+        padding: 16px 4px;
+        flex-direction: column;
+        height: 113px;
+        justify-content: flex-start;
+        align-items: center;
+        gap: 10px;
+        align-self: stretch;
+    }
+
+    .bez-title {
+        height: 34px;
+        align-self: stretch;
+        color: black;
+        text-align: center;
+        font-family: Sumana;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        letter-spacing: 0.24px;
+        text-transform: uppercase;
+    }
+
+    .w-p-bez {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        align-self: stretch;
+        gap: 10px;
+    }
+
+    .gr-bez {
+        color: #757575;
+        font-family: "Avenir Next";
+        font-size: 9px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+    }
+
+    .price-cont-bez {
+        display: flex;
+        height: 14px;
+        align-items: flex-end;
+        gap: 2px;
+    }
+
+    .price-bez {
+        color: #000;
+        text-align: right;
+        font-family: Sumana;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 110%;
+    }
+
+    .currency-bez {
+        color: #000;
+        text-align: right;
+        font-family: Gotham;
+        font-size: 10px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 110%;
+        letter-spacing: -0.2px;
+    }
+
+    /* pentru wine card */
+    .wine-list-cont {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 32px;
+        align-self: stretch;
+    }
+
+    .wine-cont {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        min-width: unset;
+        align-self: stretch;
+    }
+
+    .img-wine {
+        width: 100%;
+        height: 220px;
+        min-height: 220px;
+        background-size: contain;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .titlu-wine {
+        color: #FFF;
+        font-family: Sumana;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 110%;
+        letter-spacing: 0.4px;
+        text-transform: uppercase;
+    }
+.subtitlu-wine{
+   
+    color: #FFF;
+font-family: Sumana;
+font-size: 13px;
+font-style: normal;
+font-weight: 400;
+line-height: 18.7px;
+letter-spacing: 0.34px;
+text-transform: capitalize;
+align-self: center;
+justify-self: center;
+    
+}
+    .bauturi-col {
+        width: 100%;
+        padding-top: unset;
+        padding-bottom: unset;
+    }
+
+    #seria_clasica {
+        background: linear-gradient(180deg, rgba(0, 0, 0, 0.70) 3.35%, rgba(0, 0, 0, 0.00) 31.8%), url(img/seria_clasica_2.webp) lightgray 50% / cover no-repeat;
+    }
+
+    /* footerul */
+    footer {
+        min-width: unset;
+        padding: 16px 12px;
+        align-items: center;
+    }
+
+    .container-footer {
+        display: flex;
+        min-width: unset;
+        max-width: unset;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        align-content: center;
+        row-gap: 36px;
+        align-self: stretch;
+        flex-wrap: unset;
+    }
+
+    .footer-logo {
+        display: flex;
+        width: 84px;
+        height: 37.133px;
+        justify-content: center;
+        align-items: center;
+        flex-shrink: 0;
+    }
+
+    .footer-logo svg {
+        width: 84.005px;
+        height: 37.133px;
+        flex-shrink: 0;
+    }
+
+    .footer-contact {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        width: unset;
+        align-self: stretch;
+    }
+
+    .footer-contact span {
+        display: flex;
+        height: 18px;
+        align-items: center;
+        gap: 10px;
+        color: #FFF;
+        font-family: Gotham;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 119%;
+    }
+
+    .footer-locatie {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        align-self: stretch;
+        color: white;
+        font-family: Gotham;
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 119%;
+    }
+}
+
+@media (max-width: 390px) {
+    .right-menu {
+        width: 226px;
+        gap: 6px;
+    }
+
+    .btn-contact {
+        width: 160px;
+    }
+
+    .language-selector {
+        width: 50px;
+    }
+
+    .logo-hero img {
+        width: 100px;
+        height: auto;
+    }
+}
+
+@media (max-width:330px) {
+    .produse {
+        display: grid;
+        grid-template-columns: repeat(1, 217px);
+        justify-content: center;
+        gap: 10px;
+        width: 100%;
+    }
+}
+
+@media (max-width:345px) {
+    .alergeni-prod img {
+        width: 15px;
+        height: 15px;
+        padding: 1px;
+    }
+}
